@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Food Menu 🍽️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar">
+      <a class="logo" href="#home">My Food Menu 🍽️</a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Fresh, hot, and ready</p>
+        <h1>Delicious Food Delivered Fast</h1>
+        <p>Order your favorite meals easily</p>
+        <a class="primary-button" href="#menu">View Menu</a>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">Our specials</p>
+        <h2>Popular Menu</h2>
+      </div>
+
+      <div class="menu-grid">
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Burger with cheese and vegetables">
+          <div class="card-content">
+            <h3>Burger</h3>
+            <p>Juicy veggie burger with crispy fries.</p>
+            <div class="card-footer">
+              <span class="price">₹149</span>
+              <button class="order-button" data-food="Burger">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=800&q=80" alt="Cheesy pizza slices">
+          <div class="card-content">
+            <h3>Pizza</h3>
+            <p>Cheesy pizza topped with fresh veggies.</p>
+            <div class="card-footer">
+              <span class="price">₹299</span>
+              <button class="order-button" data-food="Pizza">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1701579231378-3726490a407b?auto=format&fit=crop&w=800&q=80" alt="Biryani served in a bowl">
+          <div class="card-content">
+            <h3>Biryani</h3>
+            <p>Flavorful biryani cooked with aromatic spices.</p>
+            <div class="card-footer">
+              <span class="price">₹249</span>
+              <button class="order-button" data-food="Biryani">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=800&q=80" alt="Pasta with tomato sauce">
+          <div class="card-content">
+            <h3>Pasta</h3>
+            <p>Creamy pasta with herbs and rich sauce.</p>
+            <div class="card-footer">
+              <span class="price">₹199</span>
+              <button class="order-button" data-food="Pasta">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=800&q=80" alt="Ice cream scoops in a cup">
+          <div class="card-content">
+            <h3>Ice Cream</h3>
+            <p>Cold and creamy dessert for every mood.</p>
+            <div class="card-footer">
+              <span class="price">₹99</span>
+              <button class="order-button" data-food="Ice Cream">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=800&q=80" alt="Fresh orange juice in a glass">
+          <div class="card-content">
+            <h3>Juice</h3>
+            <p>Fresh fruit juice served chilled.</p>
+            <div class="card-footer">
+              <span class="price">₹79</span>
+              <button class="order-button" data-food="Juice">Order Now</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div>
+        <p class="eyebrow">About us</p>
+        <h2>Food made with care</h2>
+      </div>
+      <p>
+        We serve freshly prepared meals with bold flavors, quick delivery, and friendly service.
+        Pick a favorite from the menu and enjoy restaurant-style comfort at home.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <p>&copy; 2026 My Food Menu Website. All rights reserved.</p>
+    <p>Contact: +91 98765 43210 | hello@myfoodmenu.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
